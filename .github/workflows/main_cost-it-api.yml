@@ -1,0 +1,12 @@
+﻿# ============================================================================
+# COST-IT Backend API (NestJS) - CI/CD Azure Web App Deployment Workflow
+# File: .github/workflows/main_cost-it-api.yml
+# ============================================================================
+# NOTE: Trigger set to manual (workflow_dispatch) and Azure tenant identifiers
+# sanitized for this public portfolio repository.
+# ============================================================================
+
+name: Build and deploy Node.js app to Azure Web App - COST-IT-API
+
+on:
+  workflow_dispatch:
