@@ -4,7 +4,7 @@
 
 **COST-IT** is a digital-first construction e-commerce marketplace empowering suppliers, contractors, and individual buyers to seamlessly buy, sell, and procure construction materials, heavy machinery, tools, and professional services. This repository contains the architectural layout of the **NestJS + TypeScript + PostgreSQL** backend that powers the COST-IT web and mobile applications.
 
----
+---ssd
 
 ## 📁 Project Architecture (Portfolio Showcase)
 
