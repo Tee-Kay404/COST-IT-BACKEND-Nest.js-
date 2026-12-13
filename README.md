@@ -1,4 +1,4 @@
-# COST-IT Backend API (NestJS)s
+# COST-IT Backend API (NestJS)
 
 🏗️ **COST-IT API** — Scalable, Modular RESTful Backend for the Construction Commerce Ecosystem.
 
