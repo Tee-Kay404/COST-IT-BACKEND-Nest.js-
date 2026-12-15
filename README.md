@@ -6,7 +6,7 @@
 
 ---
 
-## 📁 Project Architecture (Portfolio Showcase)sss
+## 📁 Project Architecture (Portfolio Showcase)s
 
 > **Note:** To respect company confidentiality and intellectual property, proprietary business logic, database credentials, and internal configurations have been omitted from this public repository. The complete directory tree, modular domain layout, TypeORM entity structure, and `.ts` file organization are preserved to showcase the backend architecture and engineering contributions.
 
